@@ -22,6 +22,6 @@
   "homepage": "https://github.com/JKBeeman92/conventional-commit-labeler#readme",
   "dependencies": {
     "@actions/core": "^1.6.0",
-    "@actions/github": "^6.0.0"
+    "@actions/github": "^9.1.0"
   }
 }
